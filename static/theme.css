@@ -10,11 +10,11 @@
    To change the dark colours, edit only the second block. */
 :root {
   --bg:#f4efe6; --card:#fffdf8; --field:#ffffff; --ink:#2b2622; --mute:#7d736a; --line:#ddd3c4;
-  --acc:#b5502d; --on-acc:#ffffff; --heart:#c8374f; --over:#c0392b;
+  --acc:#b5502d; --on-acc:#ffffff; --over:#c0392b;
 }
 :root[data-theme="dark"] {
   --bg:#181a1b; --card:#1e2123; --field:#1b1d1e; --ink:#e8e6e3; --mute:#a39e95; --line:#363b3d;
-  --acc:#e0794f; --on-acc:#181a1b; --heart:#ee6a82; --over:#ff7b6b;
+  --acc:#e0794f; --on-acc:#181a1b; --over:#ff7b6b;
 }
 
 * { box-sizing:border-box; }
@@ -46,10 +46,16 @@ form button { justify-self:start; margin-top:.3rem; font:700 14px Lato, system-u
 .entry p { margin:.5rem 0; white-space:pre-wrap; overflow-wrap:anywhere; }
 .foot { display:flex; justify-content:space-between; align-items:center; }
 .eid { color:var(--mute); font-size:12px; opacity:.75; }
-.heart { background:none; border:0; padding:.3rem .2rem; font:inherit; font-size:13px; color:var(--mute); cursor:pointer; min-height:2rem; }
-.heart:hover:not(:disabled) { color:var(--heart); }
-.heart.on { color:var(--heart); }
-.heart:disabled { cursor:default; }
+.replybtn { background:none; border:0; padding:.3rem .2rem; font:inherit; font-size:13px; color:var(--mute); cursor:pointer; min-height:2rem; }
+.replybtn:hover { color:var(--acc); }
+.replies { margin:.6rem 0 .2rem; padding-left:.9rem; border-left:2px solid var(--line); display:grid; gap:.7rem; }
+.reply header { display:flex; justify-content:space-between; gap:.8rem; align-items:baseline; font-size:14px; }
+.reply .n { font-weight:700; overflow-wrap:anywhere; }
+.reply .d { font-size:12px; color:var(--mute); white-space:nowrap; }
+.reply p { margin:.2rem 0 0; font-size:15px; white-space:pre-wrap; overflow-wrap:anywhere; }
+.replyform { margin:.6rem 0 .3rem; padding:.7rem .8rem; background:var(--bg); }
+.replyform .row { display:flex; gap:.8rem; align-items:center; }
+.replyform button.plain { background:none; color:var(--mute); border:0; font:inherit; font-size:13px; padding:.4rem .2rem; margin-top:.3rem; cursor:pointer; min-height:0; }
 
 .pager { display:flex; justify-content:space-between; align-items:center; margin-top:1.4rem; font-size:13px; color:var(--mute); }
 .pager button { background:none; border:0; color:var(--acc); font:inherit; cursor:pointer; padding:.6rem .2rem; }
@@ -73,6 +79,5 @@ form button { justify-self:start; margin-top:.3rem; font:700 14px Lato, system-u
 @property --line { syntax:'<color>'; inherits:true; initial-value:transparent; }
 @property --acc { syntax:'<color>'; inherits:true; initial-value:transparent; }
 @property --on-acc { syntax:'<color>'; inherits:true; initial-value:transparent; }
-@property --heart { syntax:'<color>'; inherits:true; initial-value:transparent; }
 @property --over { syntax:'<color>'; inherits:true; initial-value:transparent; }
-:root.theme-fade { transition: --bg .3s ease, --card .3s ease, --field .3s ease, --ink .3s ease, --mute .3s ease, --line .3s ease, --acc .3s ease, --on-acc .3s ease, --heart .3s ease, --over .3s ease; }
+:root.theme-fade { transition: --bg .3s ease, --card .3s ease, --field .3s ease, --ink .3s ease, --mute .3s ease, --line .3s ease, --acc .3s ease, --on-acc .3s ease, --over .3s ease; }

@@ -1,13 +1,12 @@
-guestbook api + frontend written in 3am
+guestbook api + frontend written in 3am(and perfected over a few months)
 
 features:
-- rate limit of 2 entries per day; each IP address can like an entry once per week (the IP address is kept for a week, then deleted)
-- light, dark and auto colour modes, chosen by the visitor on the page (also locks out the Dark Reader extension)
-- low effort sql database so you can actually preserve the entries
+- is a guestbook
+- has a frontend and backend
+- uses a database to store the messages
+- is open source
 
 you won't need docker to run it, but i recommend doing so
-
-for shorthand i've already added restart, stop and start scripts to root directory.
 
 just remember to set up the ports used in the docker-compose file before running the app, that's all
 

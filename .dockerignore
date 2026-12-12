@@ -1,0 +1,12 @@
+.git
+.gitignore
+.vscode
+.env*
+**/*.bak-*
+**/__pycache__
+**/*.pyc
+test*
+*.db
+mountpoint
+docker-compose.yml
+readme.md

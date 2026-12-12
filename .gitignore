@@ -2,3 +2,8 @@
 *.db
 __pycache__
 test*
+.env*
+
+*.bak-*
+
+*.log
